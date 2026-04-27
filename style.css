@@ -1,0 +1,57 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+.hero {
+  height: 35vh;
+  background: url('mural2.jpg') center/cover no-repeat;
+}
+
+.hero h1 {
+  font-size: 3rem;
+}
+
+.card img {
+  height: 250px;
+  object-fit: cover;
+}
+
+.price {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #007bff;
+}
+
+#ticket .card {
+  border: none;
+  border-radius: 15px;
+  color: white;
+  transition: 0.3s;
+}
+
+#ticket .card:nth-child(1) {
+  background: linear-gradient(135deg, #36d1dc, #5b86e5);
+}
+
+#ticket .card:nth-child(2) {
+  background: linear-gradient(135deg, #ff9966, #ff5e62);
+}
+
+#ticket .card:nth-child(3) {
+  background: linear-gradient(135deg, #7f00ff, #e100ff);
+}
+
+#ticket .card:hover {
+  transform: scale(1.05);
+}
+
+.price {
+  color: #fff;
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+footer {
+  margin-top: 50px;
+}
+
